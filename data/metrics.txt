@@ -951,3 +951,4 @@
 2026-12-01 01:12:22 UTC | chore(router): update dependencies
 2026-12-01 01:13:41 UTC | docs(db): update documentation
 2026-12-01 04:46:09 UTC | small fix
+2026-12-01 04:46:32 UTC | docs(config): clarify function purpose
