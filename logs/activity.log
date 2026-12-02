@@ -1095,3 +1095,4 @@
 2026-12-02 12:41:38 UTC | test(router): add edge case tests
 2026-12-02 12:42:27 UTC | fixes
 2026-12-02 13:29:47 UTC | style(utils): consistent quotes
+2026-12-02 13:32:45 UTC | docs(api): clarify function purpose
