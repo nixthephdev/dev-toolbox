@@ -959,3 +959,4 @@
 2026-12-02 23:37:22 UTC | docs(utils): clarify function purpose
 2026-12-02 23:41:12 UTC | feat(cache): extend output format
 2026-12-03 12:50:19 UTC | docs(handler): add usage example
+2026-12-03 12:50:41 UTC | refactor(auth): refactor nested conditions
