@@ -1101,3 +1101,4 @@
 2026-12-03 06:41:04 UTC | minor tweaks
 2026-12-03 06:42:12 UTC | hotfix
 2026-12-03 10:24:53 UTC | minor fix
+2026-12-03 10:25:14 UTC | refactor(handler): consolidate duplicate logic
