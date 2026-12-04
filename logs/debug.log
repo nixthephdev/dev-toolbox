@@ -970,3 +970,4 @@
 2026-12-04 13:12:05 UTC | tweaks
 2026-12-04 13:17:50 UTC | docs(cache): clarify function purpose
 2026-12-04 13:19:47 UTC | tweaks
+2026-12-04 18:46:04 UTC | test(logger): add integration test
