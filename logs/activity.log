@@ -1111,3 +1111,4 @@
 2026-12-04 05:34:12 UTC | fix typo
 2026-12-04 05:36:31 UTC | feat(ui): add type annotations
 2026-12-04 18:44:50 UTC | refactor(logger): extract repeated block
+2026-12-05 02:45:45 UTC | chore(parser): clean up unused code
