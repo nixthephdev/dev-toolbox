@@ -1114,3 +1114,4 @@
 2026-12-05 02:45:45 UTC | chore(parser): clean up unused code
 2026-12-05 19:43:09 UTC | test(ui): update test fixtures
 2026-12-07 02:59:24 UTC | style(logger): consistent quotes
+2026-12-07 06:27:00 UTC | fix(logger): add missing return
