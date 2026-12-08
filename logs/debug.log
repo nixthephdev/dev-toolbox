@@ -982,3 +982,4 @@
 2026-12-07 21:28:34 UTC | minor fix
 2026-12-08 05:06:06 UTC | perf(api): reduce memory usage
 2026-12-08 08:00:39 UTC | feat(ui): add retry logic
+2026-12-08 17:58:59 UTC | docs(validator): update inline notes
