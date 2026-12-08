@@ -1118,3 +1118,4 @@
 2026-12-07 21:30:31 UTC | docs(db): update documentation
 2026-12-07 21:31:55 UTC | chore(cache): clean up unused code
 2026-12-08 01:24:35 UTC | docs(ui): clarify function purpose
+2026-12-08 06:56:54 UTC | refactor(router): simplify conditional logic
