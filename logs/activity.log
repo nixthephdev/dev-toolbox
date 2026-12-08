@@ -1121,3 +1121,4 @@
 2026-12-08 06:56:54 UTC | refactor(router): simplify conditional logic
 2026-12-08 06:58:48 UTC | perf(logger): lazy load module
 2026-12-08 07:57:35 UTC | test(logger): add missing assertions
+2026-12-08 07:57:52 UTC | docs(api): update documentation
