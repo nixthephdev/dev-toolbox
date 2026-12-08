@@ -978,3 +978,4 @@
 2026-12-08 06:57:34 UTC | style(validator): consistent quotes
 2026-12-08 10:29:16 UTC | clean up
 2026-12-08 10:32:03 UTC | chore(auth): remove redundant check
+2026-12-08 18:00:52 UTC | chore(db): remove dead code
