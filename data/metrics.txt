@@ -981,3 +981,4 @@
 2026-12-08 18:00:52 UTC | chore(db): remove dead code
 2026-12-09 01:46:33 UTC | minor tweaks
 2026-12-09 14:39:36 UTC | refactor(validator): consolidate duplicate logic
+2026-12-09 23:21:40 UTC | docs(ui): update inline notes
