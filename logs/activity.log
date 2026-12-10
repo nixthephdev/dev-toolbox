@@ -1132,3 +1132,4 @@
 2026-12-10 05:31:25 UTC | fix(parser): add missing guard clause
 2026-12-10 06:31:13 UTC | fix(utils): patch broken validation
 2026-12-10 07:39:15 UTC | fix typo
+2026-12-10 07:40:56 UTC | perf(parser): lazy load module
