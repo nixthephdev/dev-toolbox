@@ -1136,3 +1136,4 @@
 2026-12-10 09:09:21 UTC | style(ui): improve readability
 2026-12-10 10:45:06 UTC | wip
 2026-12-10 10:46:16 UTC | chore(parser): remove dead code
+2026-12-10 10:47:47 UTC | feat(db): add input sanitization
