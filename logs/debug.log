@@ -1006,3 +1006,4 @@
 2026-12-11 07:22:15 UTC | docs(auth): update documentation
 2026-12-11 07:24:28 UTC | perf(logger): lazy load module
 2026-12-11 07:25:53 UTC | wip
+2026-12-11 08:31:50 UTC | fix(parser): handle null values
