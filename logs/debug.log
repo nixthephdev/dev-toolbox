@@ -1003,3 +1003,4 @@
 2026-12-11 03:28:26 UTC | fix(validator): add missing guard clause
 2026-12-11 04:57:35 UTC | docs(parser): clarify function purpose
 2026-12-11 04:58:25 UTC | fix(logger): add missing return
+2026-12-11 07:22:15 UTC | docs(auth): update documentation
