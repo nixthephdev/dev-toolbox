@@ -992,3 +992,4 @@
 2026-12-11 09:13:00 UTC | perf(handler): lazy load module
 2026-12-11 09:14:23 UTC | fixes
 2026-12-11 11:36:12 UTC | clean up
+2026-12-12 01:38:48 UTC | fix(db): handle null values
