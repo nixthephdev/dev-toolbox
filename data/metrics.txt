@@ -996,3 +996,4 @@
 2026-12-12 08:17:18 UTC | hotfix
 2026-12-12 08:18:35 UTC | docs(api): update documentation
 2026-12-12 10:59:12 UTC | update
+2026-12-13 06:08:08 UTC | perf(logger): trim unnecessary dependencies
