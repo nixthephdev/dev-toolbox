@@ -1033,3 +1033,4 @@
 2026-12-15 12:51:29 UTC | chore(validator): clean up unused code
 2026-12-15 15:09:31 UTC | chore(handler): routine maintenance
 2026-12-15 15:59:17 UTC | fixes
+2026-12-15 21:23:12 UTC | fix(cache): add missing guard clause
