@@ -1035,3 +1035,4 @@
 2026-12-15 15:59:17 UTC | fixes
 2026-12-15 21:23:12 UTC | fix(cache): add missing guard clause
 2026-12-15 21:24:02 UTC | minor changes
+2026-12-16 00:45:40 UTC | test(handler): add integration test
