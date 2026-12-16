@@ -1036,3 +1036,4 @@
 2026-12-15 21:23:12 UTC | fix(cache): add missing guard clause
 2026-12-15 21:24:02 UTC | minor changes
 2026-12-16 00:45:40 UTC | test(handler): add integration test
+2026-12-16 00:46:37 UTC | docs(api): update documentation
