@@ -1191,3 +1191,4 @@
 2026-12-18 21:31:21 UTC | feat(utils): add type annotations
 2026-12-18 21:35:18 UTC | patch
 2026-12-18 23:28:22 UTC | update notes
+2026-12-18 23:31:18 UTC | perf(db): cache repeated calls
