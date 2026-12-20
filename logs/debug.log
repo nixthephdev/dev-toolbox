@@ -1062,3 +1062,4 @@
 2026-12-19 15:50:32 UTC | minor changes
 2026-12-19 16:24:55 UTC | minor tweaks
 2026-12-20 04:26:59 UTC | wip
+2026-12-20 20:27:52 UTC | perf(validator): lazy load module
