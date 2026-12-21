@@ -1039,3 +1039,4 @@
 2026-12-19 07:29:44 UTC | minor changes
 2026-12-19 16:26:28 UTC | small fix
 2026-12-20 20:29:24 UTC | docs(validator): add param descriptions
+2026-12-21 00:58:11 UTC | fix(api): patch broken validation
