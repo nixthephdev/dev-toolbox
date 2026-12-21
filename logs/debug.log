@@ -1063,3 +1063,4 @@
 2026-12-19 16:24:55 UTC | minor tweaks
 2026-12-20 04:26:59 UTC | wip
 2026-12-20 20:27:52 UTC | perf(validator): lazy load module
+2026-12-21 01:00:34 UTC | docs(db): clarify function purpose
