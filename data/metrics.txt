@@ -1046,3 +1046,4 @@
 2026-12-21 14:55:52 UTC | tidy up
 2026-12-21 18:01:38 UTC | wip
 2026-12-21 18:06:30 UTC | fix(auth): fix incorrect regex
+2026-12-22 03:28:18 UTC | docs(db): add usage example
