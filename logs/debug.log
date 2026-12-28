@@ -1096,3 +1096,4 @@
 2026-12-28 02:20:15 UTC | test(parser): add integration test
 2026-12-28 05:29:29 UTC | update notes
 2026-12-28 09:40:06 UTC | chore(config): clean up unused code
+2026-12-28 09:42:39 UTC | test(validator): update test fixtures
