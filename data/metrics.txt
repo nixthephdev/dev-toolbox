@@ -1071,3 +1071,4 @@
 2026-12-28 02:18:07 UTC | chore(config): clean up unused code
 2026-12-28 05:30:24 UTC | refactor(validator): extract repeated block
 2026-12-28 09:43:27 UTC | fix(db): fix incorrect regex
+2026-12-28 16:01:15 UTC | docs(config): add param descriptions
