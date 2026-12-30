@@ -1256,3 +1256,4 @@
 2026-12-29 06:32:17 UTC | chore(ui): update dependencies
 2026-12-29 22:31:04 UTC | fix(handler): fix incorrect regex
 2026-12-30 01:34:24 UTC | tidy up
+2026-12-30 01:37:12 UTC | fix(parser): fix incorrect regex
