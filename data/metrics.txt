@@ -1079,3 +1079,4 @@
 2026-12-29 19:54:06 UTC | fix(config): correct off-by-one error
 2026-12-30 03:04:10 UTC | update
 2026-12-30 05:01:21 UTC | test(cache): add missing assertions
+2026-12-31 01:01:04 UTC | feat(cache): add retry logic
