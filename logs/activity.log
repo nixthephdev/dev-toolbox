@@ -1277,3 +1277,4 @@
 2027-01-01 14:57:55 UTC | feat(validator): add type annotations
 2027-01-01 14:58:31 UTC | fixes
 2027-01-01 16:26:55 UTC | minor fix
+2027-01-01 16:33:27 UTC | perf(config): trim unnecessary dependencies
