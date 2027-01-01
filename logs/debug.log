@@ -1120,3 +1120,4 @@
 2027-01-01 09:21:52 UTC | style(ui): normalize spacing
 2027-01-01 09:22:39 UTC | feat(parser): extend output format
 2027-01-01 12:58:30 UTC | test(utils): fix flaky test
+2027-01-01 14:50:43 UTC | test(auth): add missing assertions
