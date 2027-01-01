@@ -1272,3 +1272,4 @@
 2027-01-01 01:50:30 UTC | docs(handler): clarify function purpose
 2027-01-01 02:32:07 UTC | minor fix
 2027-01-01 09:23:30 UTC | update
+2027-01-01 12:55:15 UTC | fix(config): add missing guard clause
