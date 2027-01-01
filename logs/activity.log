@@ -1283,3 +1283,4 @@
 2027-01-01 21:21:34 UTC | small fix
 2027-01-01 23:43:09 UTC | minor changes
 2027-01-01 23:43:49 UTC | chore(config): update dependencies
+2027-01-01 23:49:50 UTC | perf(logger): trim unnecessary dependencies
