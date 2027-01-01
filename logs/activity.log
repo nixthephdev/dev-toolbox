@@ -1279,3 +1279,4 @@
 2027-01-01 16:26:55 UTC | minor fix
 2027-01-01 16:33:27 UTC | perf(config): trim unnecessary dependencies
 2027-01-01 18:31:22 UTC | style(cache): normalize spacing
+2027-01-01 21:20:09 UTC | fix(validator): correct off-by-one error
